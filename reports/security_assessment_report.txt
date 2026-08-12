@@ -1,0 +1,232 @@
+NETWORK SECURITY ASSESSMENT REPORT
+======================================================================
+
+Target: 127.0.0.1
+Scan Date: 2026-08-12 23:55:50
+Open Ports: 27
+
+OPEN SERVICES
+----------------------------------------------------------------------
+Port: 135
+Service: Microsoft RPC
+Version: Unknown
+Confidence: LIMITED
+Risk: MEDIUM
+Finding: Microsoft RPC service is exposed. Version information is unavailable.
+Recommendation: Verify that RPC exposure is required and restrict access using appropriate firewall controls. Obtain reliable version information before performing version-specific vulnerability matching.
+----------------------------------------------------------------------
+Port: 445
+Service: SMB
+Version: Unknown
+Confidence: LIMITED
+Risk: MEDIUM
+Finding: SMB service is exposed. Version information is unavailable.
+Recommendation: Verify that SMB access is required and restrict it to trusted systems or networks. Obtain reliable version information before performing version-specific vulnerability matching.
+----------------------------------------------------------------------
+Port: 3000
+Service: Unknown
+Version: Unknown
+Confidence: LIMITED
+Risk: INFO
+Finding: Service identified, but no specific assessment rule exists. Version information is unavailable.
+Recommendation: Perform manual security review. Obtain reliable version information before performing version-specific vulnerability matching.
+----------------------------------------------------------------------
+Port: 5040
+Service: Unknown
+Version: Unknown
+Confidence: LIMITED
+Risk: INFO
+Finding: Service identified, but no specific assessment rule exists. Version information is unavailable.
+Recommendation: Perform manual security review. Obtain reliable version information before performing version-specific vulnerability matching.
+----------------------------------------------------------------------
+Port: 7680
+Service: Unknown
+Version: Unknown
+Confidence: LIMITED
+Risk: INFO
+Finding: Service identified, but no specific assessment rule exists. Version information is unavailable.
+Recommendation: Perform manual security review. Obtain reliable version information before performing version-specific vulnerability matching.
+----------------------------------------------------------------------
+Port: 8000
+Service: Unknown
+Version: Unknown
+Confidence: LIMITED
+Risk: INFO
+Finding: Service identified, but no specific assessment rule exists. Version information is unavailable.
+Recommendation: Perform manual security review. Obtain reliable version information before performing version-specific vulnerability matching.
+----------------------------------------------------------------------
+Port: 9080
+Service: Unknown
+Version: Unknown
+Confidence: LIMITED
+Risk: INFO
+Finding: Service identified, but no specific assessment rule exists. Version information is unavailable.
+Recommendation: Perform manual security review. Obtain reliable version information before performing version-specific vulnerability matching.
+----------------------------------------------------------------------
+Port: 9197
+Service: Unknown
+Version: Unknown
+Confidence: LIMITED
+Risk: INFO
+Finding: Service identified, but no specific assessment rule exists. Version information is unavailable.
+Recommendation: Perform manual security review. Obtain reliable version information before performing version-specific vulnerability matching.
+----------------------------------------------------------------------
+Port: 9996
+Service: Unknown
+Version: Unknown
+Confidence: LIMITED
+Risk: INFO
+Finding: Service identified, but no specific assessment rule exists. Version information is unavailable.
+Recommendation: Perform manual security review. Obtain reliable version information before performing version-specific vulnerability matching.
+----------------------------------------------------------------------
+Port: 27036
+Service: Unknown
+Version: Unknown
+Confidence: LIMITED
+Risk: INFO
+Finding: Service identified, but no specific assessment rule exists. Version information is unavailable.
+Recommendation: Perform manual security review. Obtain reliable version information before performing version-specific vulnerability matching.
+----------------------------------------------------------------------
+Port: 27060
+Service: Unknown
+Version: Unknown
+Confidence: LIMITED
+Risk: INFO
+Finding: Service identified, but no specific assessment rule exists. Version information is unavailable.
+Recommendation: Perform manual security review. Obtain reliable version information before performing version-specific vulnerability matching.
+----------------------------------------------------------------------
+Port: 49664
+Service: Unknown
+Version: Unknown
+Confidence: LIMITED
+Risk: INFO
+Finding: Service identified, but no specific assessment rule exists. Version information is unavailable.
+Recommendation: Perform manual security review. Obtain reliable version information before performing version-specific vulnerability matching.
+----------------------------------------------------------------------
+Port: 49665
+Service: Unknown
+Version: Unknown
+Confidence: LIMITED
+Risk: INFO
+Finding: Service identified, but no specific assessment rule exists. Version information is unavailable.
+Recommendation: Perform manual security review. Obtain reliable version information before performing version-specific vulnerability matching.
+----------------------------------------------------------------------
+Port: 49666
+Service: Unknown
+Version: Unknown
+Confidence: LIMITED
+Risk: INFO
+Finding: Service identified, but no specific assessment rule exists. Version information is unavailable.
+Recommendation: Perform manual security review. Obtain reliable version information before performing version-specific vulnerability matching.
+----------------------------------------------------------------------
+Port: 49667
+Service: Unknown
+Version: Unknown
+Confidence: LIMITED
+Risk: INFO
+Finding: Service identified, but no specific assessment rule exists. Version information is unavailable.
+Recommendation: Perform manual security review. Obtain reliable version information before performing version-specific vulnerability matching.
+----------------------------------------------------------------------
+Port: 49668
+Service: Unknown
+Version: Unknown
+Confidence: LIMITED
+Risk: INFO
+Finding: Service identified, but no specific assessment rule exists. Version information is unavailable.
+Recommendation: Perform manual security review. Obtain reliable version information before performing version-specific vulnerability matching.
+----------------------------------------------------------------------
+Port: 49675
+Service: Unknown
+Version: Unknown
+Confidence: LIMITED
+Risk: INFO
+Finding: Service identified, but no specific assessment rule exists. Version information is unavailable.
+Recommendation: Perform manual security review. Obtain reliable version information before performing version-specific vulnerability matching.
+----------------------------------------------------------------------
+Port: 53435
+Service: Unknown
+Version: Unknown
+Confidence: LIMITED
+Risk: INFO
+Finding: Service identified, but no specific assessment rule exists. Version information is unavailable.
+Recommendation: Perform manual security review. Obtain reliable version information before performing version-specific vulnerability matching.
+----------------------------------------------------------------------
+Port: 53436
+Service: Unknown
+Version: Unknown
+Confidence: LIMITED
+Risk: INFO
+Finding: Service identified, but no specific assessment rule exists. Version information is unavailable.
+Recommendation: Perform manual security review. Obtain reliable version information before performing version-specific vulnerability matching.
+----------------------------------------------------------------------
+Port: 58590
+Service: Unknown
+Version: Unknown
+Confidence: LIMITED
+Risk: INFO
+Finding: Service identified, but no specific assessment rule exists. Version information is unavailable.
+Recommendation: Perform manual security review. Obtain reliable version information before performing version-specific vulnerability matching.
+----------------------------------------------------------------------
+Port: 58591
+Service: Unknown
+Version: Unknown
+Confidence: LIMITED
+Risk: INFO
+Finding: Service identified, but no specific assessment rule exists. Version information is unavailable.
+Recommendation: Perform manual security review. Obtain reliable version information before performing version-specific vulnerability matching.
+----------------------------------------------------------------------
+Port: 58611
+Service: Unknown
+Version: Unknown
+Confidence: LIMITED
+Risk: INFO
+Finding: Service identified, but no specific assessment rule exists. Version information is unavailable.
+Recommendation: Perform manual security review. Obtain reliable version information before performing version-specific vulnerability matching.
+----------------------------------------------------------------------
+Port: 58812
+Service: Unknown
+Version: Unknown
+Confidence: LIMITED
+Risk: INFO
+Finding: Service identified, but no specific assessment rule exists. Version information is unavailable.
+Recommendation: Perform manual security review. Obtain reliable version information before performing version-specific vulnerability matching.
+----------------------------------------------------------------------
+Port: 58813
+Service: Unknown
+Version: Unknown
+Confidence: LIMITED
+Risk: INFO
+Finding: Service identified, but no specific assessment rule exists. Version information is unavailable.
+Recommendation: Perform manual security review. Obtain reliable version information before performing version-specific vulnerability matching.
+----------------------------------------------------------------------
+Port: 61054
+Service: Unknown
+Version: Unknown
+Confidence: LIMITED
+Risk: INFO
+Finding: Service identified, but no specific assessment rule exists. Version information is unavailable.
+Recommendation: Perform manual security review. Obtain reliable version information before performing version-specific vulnerability matching.
+----------------------------------------------------------------------
+Port: 64231
+Service: Unknown
+Version: Unknown
+Confidence: LIMITED
+Risk: INFO
+Finding: Service identified, but no specific assessment rule exists. Version information is unavailable.
+Recommendation: Perform manual security review. Obtain reliable version information before performing version-specific vulnerability matching.
+----------------------------------------------------------------------
+Port: 64234
+Service: Unknown
+Version: Unknown
+Confidence: LIMITED
+Risk: INFO
+Finding: Service identified, but no specific assessment rule exists. Version information is unavailable.
+Recommendation: Perform manual security review. Obtain reliable version information before performing version-specific vulnerability matching.
+----------------------------------------------------------------------
+
+ASSESSMENT SUMMARY
+----------------------------------------------------------------------
+Confirmed vulnerability matches: 0
+No confirmed version-specific vulnerabilities were identified from the available evidence.
+
+END OF REPORT
