@@ -96,18 +96,25 @@ export default function SecurityAssessmentDashboard() {
 
   useEffect(() => {
     checkApiHealth();
+    const interval = setInterval(() => {
+      checkApiHealth();
+    }, 3000);
+    return () => clearInterval(interval);
   }, []);
 
-  const checkApiHealth = async () => {
+  const checkApiHealth = async (): Promise<boolean> => {
     try {
       const res = await fetch(`${API_BASE_URL}/`, { method: "GET" });
       if (res.ok) {
         setApiConnected(true);
+        return true;
       } else {
         setApiConnected(false);
+        return false;
       }
     } catch {
       setApiConnected(false);
+      return false;
     }
   };
 
@@ -147,7 +154,8 @@ export default function SecurityAssessmentDashboard() {
     setIsScanning(true);
 
     try {
-      if (apiConnected) {
+      const isLive = await checkApiHealth();
+      if (isLive) {
         const response = await fetch(`${API_BASE_URL}/api/scan`, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
@@ -254,7 +262,8 @@ END OF REPORT`;
   const handleVulnerabilitySearch = async () => {
     setIsSearchingVuln(true);
     try {
-      if (apiConnected) {
+      const isLive = await checkApiHealth();
+      if (isLive) {
         const res = await fetch(`${API_BASE_URL}/api/vulnerability/check`, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
